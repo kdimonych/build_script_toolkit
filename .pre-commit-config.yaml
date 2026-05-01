@@ -16,6 +16,30 @@ repos:
         language: system
         types: [ rust ]
         pass_filenames: false
+      - id: cargo-test
+        name: cargo test
+        entry: cargo test --workspace
+        language: system
+        types: [ rust ]
+        pass_filenames: false
+      - id: cargo-package-build-log
+        name: cargo package build_log
+        entry: cargo package -p build_log --allow-dirty
+        language: system
+        types: [ rust ]
+        pass_filenames: false
+      - id: cargo-package-build-script-directives
+        name: cargo package build_script_directives
+        entry: cargo package -p build_script_directives --allow-dirty
+        language: system
+        types: [ rust ]
+        pass_filenames: false
+      - id: cargo-package-memory-x-tools
+        name: cargo package memory_x_tools
+        entry: cargo package -p memory_x_tools --allow-dirty
+        language: system
+        types: [ rust ]
+        pass_filenames: false
 
   - repo: https://github.com/codespell-project/codespell
     rev: v2.4.1
