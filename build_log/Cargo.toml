@@ -1,0 +1,18 @@
+[package]
+name = "build_log"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+documentation = "https://docs.rs/build_log"
+description = "Colored logging macros for Rust build scripts"
+readme = "README.md"
+keywords = ["build-script", "cargo", "logging"]
+categories = ["development-tools::build-utils"]
+
+
+[lib]
+name = "build_log"
+path = "src/lib.rs"

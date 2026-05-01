@@ -1,0 +1,17 @@
+[package]
+name = "build_script_directives"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+documentation = "https://docs.rs/build_script_directives"
+description = "Macro helpers for emitting Cargo build script instructions"
+readme = "README.md"
+keywords = ["build-script", "cargo", "directives"]
+categories = ["development-tools::build-utils"]
+
+[lib]
+name = "build_script_directives"
+path = "src/lib.rs"

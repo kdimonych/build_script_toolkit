@@ -1,0 +1,21 @@
+[package]
+name = "memory_x_tools"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+documentation = "https://docs.rs/memory_x_tools"
+description = "Helpers for copying memory.x and related build assets from build scripts"
+readme = "README.md"
+keywords = ["build-script", "memory-x", "linker-script"]
+categories = ["development-tools::build-utils", "filesystem"]
+
+[lib]
+name = "memory_x_tools"
+path = "src/lib.rs"
+
+[dependencies]
+build_log.workspace = true
+build_script_directives.workspace = true
